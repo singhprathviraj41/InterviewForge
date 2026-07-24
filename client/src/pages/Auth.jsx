@@ -10,7 +10,7 @@ import { useDispatch } from 'react-redux'
 import { setUserData } from '../redux/userSlice'
 
 
-const ServerUrl = "http://localhost:8000";
+const ServerUrl = "https://interviewforge-gf6g.onrender.com";
 
 const Auth = ({isModel = false}) => {
 
